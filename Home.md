@@ -4,7 +4,7 @@
 ## Bienvenue !
 
 Ce WIKI a pour objectif de :
-* faire office de [FAQ](https://github.com/erk3/sciz/wiki/1.--Foire-Aux-Questions);
+* faire office de [FAQ](https://github.com/erk3/sciz/wiki/1.--Foire-Aux-Questions) ;
 * servir de [guide utilisateur](https://github.com/erk3/sciz/wiki/2.-Guide-utilisateur) ;
 * vous aider à configurer les [plugins](https://github.com/erk3/sciz/wiki/3.-Plugins).
 
