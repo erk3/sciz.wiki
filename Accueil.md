@@ -1,3 +1,9 @@
 ![SCIZ LOGO](https://github.com/erk3/sciz/blob/master/web/public/images/sciz-logo-quarter.png)
-# Bienvenue !
+
+Ce WIKI a pour objectif de :
+* 
+
+Ce WIKI n'a *PAS* pour objectif de :
+* vous aider à installer une instance de SCIZ (voir les [instructions d'installation](https://github.com/erk3/sciz/blob/master/INSTALL.md)).
+
 
