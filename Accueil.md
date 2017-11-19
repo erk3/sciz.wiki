@@ -1,8 +1,8 @@
 ![SCIZ LOGO](https://github.com/erk3/sciz/blob/master/web/public/images/sciz-logo-quarter.png)
 
-# Système de Chauve-souris Interdimensionnel pour Zhumains
+## Système de Chauve-souris Interdimensionnel pour Zhumains
 
-## Bienvenue !
+### Bienvenue !
 
 Ce WIKI a pour objectif de :
 * faire office de foire aux questions ;
